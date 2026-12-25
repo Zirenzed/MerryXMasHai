@@ -3,7 +3,7 @@ export const content = {
   hero: {
     greeting: 'A little Christmas story...',
     title: 'A Little Christmas, Under the Same Moon',
-    subtitle: 'ของเล็กๆน้อยๆบางอย่างสำหรับฮายของผมคนเดียว',
+    subtitle: 'เว็บนี้ทำขึ้นสำหรับฮายของผมคนเดียว',
     button: 'Begin the Journey',
     image: 'images/hai-christmas-hero.webp',
     alt: 'A black cat in a Santa hat looking up at a crescent moon over snowy rooftops',
@@ -39,7 +39,7 @@ export const content = {
       { icon: 'Sun', label: 'Your warmth', text: 'ผมรู้สึกอบอุ่นใจทุกครั้งที่ได้คุยกับเบบี๋ครับ' },
       { icon: 'Smile', label: 'Your smile', text: 'ผมอยากให้เบบี๋ยิ้มแบบนี้ไปทุกๆวันเลย รักนะครับ' },
       { icon: 'Feather', label: 'Your gentleness', text: 'เบบี๋น่ารักและใจดีกับผมเสมอ ขอบคุณนะครับ' },
-      { icon: 'Sparkles', label: 'Just you', text: 'No big reason needed. You being you is enough.' },
+      { icon: 'Sparkles', label: 'Just you', text: 'ไม่มีเหตุผลอะไรเลย แค่เป็นเบบี๋ก็น่ารักมากๆแล้วครับ' },
     ],
   },
   moon: {
